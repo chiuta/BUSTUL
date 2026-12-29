@@ -1,0 +1,360 @@
+{
+  "id": "bustul",
+  "name": "BUSTUL",
+  "tagline": "statui, plăci comemorative și artă stradală",
+  "singular": "Operă",
+  "icon": "🗿",
+  "color": "#455a64",
+  "data": "https://chiuta.ro/vatra-date/bustul/",
+  "tag": "vatra-bustul",
+  "version": "0.6.0",
+  "fields": {
+    "historic": "Tip istoric",
+    "tourism": "Tip",
+    "memorial": "Fel de memorial",
+    "artwork_type": "Fel de lucrare",
+    "artist_name": "Autor",
+    "start_date": "Datare",
+    "inscription": "Inscripție",
+    "material": "Material"
+  },
+  "values": {
+    "memorial": "memorial",
+    "monument": "monument",
+    "artwork": "artă în spațiu public",
+    "plaque": "placă",
+    "statue": "statuie",
+    "bust": "bust",
+    "war_memorial": "monument al eroilor",
+    "sculpture": "sculptură",
+    "mural": "pictură murală",
+    "graffiti": "graffiti",
+    "mosaic": "mozaic",
+    "installation": "instalație",
+    "stone": "piatră",
+    "metal": "metal"
+  },
+  "reports": {
+    "ok": "✅ La locul ei",
+    "damaged": "🔨 Deteriorată",
+    "missing": "❓ Dispărută"
+  },
+  "bad": [
+    "damaged",
+    "missing"
+  ],
+  "filters": [
+    {
+      "id": "plaque",
+      "tag": "memorial",
+      "value": "plaque",
+      "label": "🪧 Plăci"
+    },
+    {
+      "id": "statue",
+      "tag": "artwork_type",
+      "value": "statue",
+      "label": "🗿 Statui"
+    },
+    {
+      "id": "art",
+      "tag": "tourism",
+      "value": "artwork",
+      "label": "🎨 Artă"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "statues, memorial plaques and street art",
+      "singular": "Work",
+      "fields": {
+        "historic": "Historic type",
+        "tourism": "Type",
+        "memorial": "Memorial type",
+        "artwork_type": "Artwork type",
+        "artist_name": "Artist",
+        "start_date": "Dates from",
+        "inscription": "Inscription",
+        "material": "Material"
+      },
+      "values": {
+        "memorial": "memorial",
+        "monument": "monument",
+        "artwork": "public artwork",
+        "plaque": "plaque",
+        "statue": "statue",
+        "bust": "bust",
+        "war_memorial": "war memorial",
+        "sculpture": "sculpture",
+        "mural": "mural",
+        "graffiti": "graffiti",
+        "mosaic": "mosaic",
+        "installation": "installation",
+        "stone": "stone",
+        "metal": "metal"
+      },
+      "reports": {
+        "ok": "✅ In place",
+        "damaged": "🔨 Damaged",
+        "missing": "❓ Gone"
+      },
+      "filters": {
+        "plaque": "🪧 Plaques",
+        "statue": "🗿 Statues",
+        "art": "🎨 Artworks"
+      }
+    },
+    "hu": {
+      "tagline": "szobrok, emléktáblák és utcai művészet",
+      "singular": "Alkotás",
+      "fields": {
+        "historic": "Történeti típus",
+        "tourism": "Típus",
+        "memorial": "Emlékmű fajtája",
+        "artwork_type": "Alkotás fajtája",
+        "artist_name": "Alkotó",
+        "start_date": "Keletkezés",
+        "inscription": "Felirat",
+        "material": "Anyag"
+      },
+      "values": {
+        "memorial": "emlékhely",
+        "monument": "monumentális emlékmű",
+        "artwork": "köztéri alkotás",
+        "plaque": "emléktábla",
+        "statue": "szobor",
+        "bust": "mellszobor",
+        "war_memorial": "háborús emlékmű",
+        "sculpture": "plasztika",
+        "mural": "falfestmény",
+        "graffiti": "graffiti",
+        "mosaic": "mozaik",
+        "installation": "installáció",
+        "stone": "kő",
+        "metal": "fém"
+      },
+      "reports": {
+        "ok": "✅ A helyén van",
+        "damaged": "🔨 Megrongálva",
+        "missing": "❓ Eltűnt"
+      },
+      "filters": {
+        "plaque": "🪧 Táblák",
+        "statue": "🗿 Szobrok",
+        "art": "🎨 Alkotások"
+      }
+    },
+    "de": {
+      "tagline": "Statuen, Gedenktafeln und Kunst im Freien",
+      "singular": "Werk",
+      "fields": {
+        "historic": "Historischer Typ",
+        "tourism": "Typ",
+        "memorial": "Art des Denkmals",
+        "artwork_type": "Art des Werks",
+        "artist_name": "Künstler",
+        "start_date": "Entstanden",
+        "inscription": "Inschrift",
+        "material": "Material"
+      },
+      "values": {
+        "memorial": "Gedenkstätte",
+        "monument": "Monument",
+        "artwork": "Kunstwerk",
+        "plaque": "Gedenktafel",
+        "statue": "Statue",
+        "bust": "Büste",
+        "war_memorial": "Kriegerdenkmal",
+        "sculpture": "Skulptur",
+        "mural": "Wandbild",
+        "graffiti": "Graffiti",
+        "mosaic": "Mosaik",
+        "installation": "Installation",
+        "stone": "Stein",
+        "metal": "Metall"
+      },
+      "reports": {
+        "ok": "✅ Vorhanden",
+        "damaged": "🔨 Beschädigt",
+        "missing": "❓ Verschwunden"
+      },
+      "filters": {
+        "plaque": "🪧 Tafeln",
+        "statue": "🗿 Statuen",
+        "art": "🎨 Kunstwerke"
+      }
+    },
+    "fr": {
+      "tagline": "statues, plaques et art de rue",
+      "singular": "Œuvre",
+      "fields": {
+        "historic": "Type historique",
+        "tourism": "Type",
+        "memorial": "Type de mémorial",
+        "artwork_type": "Type d’œuvre",
+        "artist_name": "Artiste",
+        "start_date": "Date",
+        "inscription": "Inscription",
+        "material": "Matériau"
+      },
+      "values": {
+        "memorial": "mémorial",
+        "monument": "monument",
+        "artwork": "œuvre d’art",
+        "plaque": "plaque",
+        "statue": "statue",
+        "bust": "buste",
+        "war_memorial": "monument aux morts",
+        "sculpture": "sculpture",
+        "mural": "fresque",
+        "graffiti": "graffiti",
+        "mosaic": "mosaïque",
+        "installation": "installation",
+        "stone": "pierre",
+        "metal": "métal"
+      },
+      "reports": {
+        "ok": "✅ En place",
+        "damaged": "🔨 Abîmée",
+        "missing": "❓ Disparue"
+      },
+      "filters": {
+        "plaque": "🪧 Plaques",
+        "statue": "🗿 Statues",
+        "art": "🎨 Œuvres"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Cine e pe soclul ăsta?",
+      "lead": "Statui, busturi, plăci și artă în spațiul public din România, cu detaliile trecute în OpenStreetMap.",
+      "cards": [
+        [
+          "🚶",
+          "La plimbare",
+          "Vezi ce operă e cel mai aproape de tine."
+        ],
+        [
+          "🔨",
+          "Vandalism sau dispariție",
+          "Poți nota că o lucrare e deteriorată sau nu mai e acolo."
+        ]
+      ],
+      "faq": [
+        [
+          "De ce unele n-au nume sau autor?",
+          "Pentru că nu au fost trecute în OpenStreetMap. Le poți completa acolo."
+        ],
+        [
+          "Inscripția e întreagă?",
+          "Nu mereu: textele lungi sunt scurtate. Citește-o la fața locului."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Who is on that pedestal?",
+      "lead": "Statues, busts, plaques and public art in Romania, with the details recorded in OpenStreetMap.",
+      "cards": [
+        [
+          "🚶",
+          "On a walk",
+          "Find the work closest to you."
+        ],
+        [
+          "🔨",
+          "Vandalism or loss",
+          "Note that a work is damaged or gone."
+        ]
+      ],
+      "faq": [
+        [
+          "Why no name or artist on some?",
+          "Because nobody has added them to OpenStreetMap. You can do so there."
+        ],
+        [
+          "Is the inscription complete?",
+          "Not always: long texts are cut short. Read it on site."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Ki áll a talapzaton?",
+      "lead": "Romániai szobrok, mellszobrok, táblák és köztéri alkotások az OpenStreetMapben rögzített adatokkal.",
+      "cards": [
+        [
+          "🚶",
+          "Sétához",
+          "Nézd meg, melyik alkotás van a legközelebb."
+        ],
+        [
+          "🔨",
+          "Rongálás vagy eltűnés",
+          "Jelezheted, ha megrongálták vagy eltűnt."
+        ]
+      ],
+      "faq": [
+        [
+          "Miért nincs néhánynak neve?",
+          "Mert még nem írták be az OpenStreetMapbe. Ott pótolhatod."
+        ],
+        [
+          "Teljes a felirat?",
+          "Nem mindig: a hosszú szövegek rövidítve jelennek meg. Olvasd el a helyszínen."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wer steht da auf dem Sockel?",
+      "lead": "Statuen, Büsten, Tafeln und Kunst im öffentlichen Raum in Rumänien mit den in OpenStreetMap erfassten Angaben.",
+      "cards": [
+        [
+          "🚶",
+          "Beim Spaziergang",
+          "Finde das nächste Werk."
+        ],
+        [
+          "🔨",
+          "Vandalismus oder Verlust",
+          "Melde Schäden oder Fehlen."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum fehlen manchmal Name oder Künstler?",
+          "Weil sie in OpenStreetMap fehlen. Du kannst sie dort ergänzen."
+        ],
+        [
+          "Ist die Inschrift vollständig?",
+          "Nicht immer: lange Texte werden gekürzt. Lies sie vor Ort."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Qui est sur ce socle ?",
+      "lead": "Statues, bustes, plaques et art public en Roumanie, avec les détails saisis dans OpenStreetMap.",
+      "cards": [
+        [
+          "🚶",
+          "En balade",
+          "Trouvez l’œuvre la plus proche."
+        ],
+        [
+          "🔨",
+          "Vandalisme ou disparition",
+          "Signalez un dégât ou une disparition."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi parfois ni nom ni auteur ?",
+          "Parce qu’ils manquent dans OpenStreetMap. Vous pouvez les y ajouter."
+        ],
+        [
+          "L’inscription est-elle entière ?",
+          "Pas toujours : les textes longs sont coupés. Lisez-la sur place."
+        ]
+      ]
+    }
+  }
+}
