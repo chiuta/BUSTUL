@@ -1,0 +1,66 @@
+{
+ "tagline": "heykeller, hatıra tahtaları ve soqaq sanatı",
+ "singular": "Eser",
+ "fields": {
+  "historic": "Tarihiy çeşit",
+  "tourism": "Çeşit",
+  "memorial": "Abide çeşiti",
+  "artwork_type": "Eser çeşiti",
+  "artist_name": "Müellif",
+  "start_date": "Tarihı",
+  "inscription": "Yazı",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ Yerinde",
+  "damaged": "🔨 Zararlanğan",
+  "missing": "❓ Yoq olğan"
+ },
+ "landing": {
+  "headline": "O kaidede kim tura?",
+  "lead": "Romaniyada heykeller, büstler, tahtalar ve umumiy sanat, OpenStreetMap'te yazılğan tafsilâtnen.",
+  "cards": [
+   [
+    "🚶",
+    "Gezintide",
+    "Saña eñ yaqın eserni tap."
+   ],
+   [
+    "🔨",
+    "Vandalizm yaki ğayıp oluv",
+    "Eserniñ zararlanğanını yaki yoq olğanını qayd et."
+   ]
+  ],
+  "faq": [
+   [
+    "Niçün bazılarında ad yaki müellif yoq?",
+    "Çünki olarnı kimse OpenStreetMap'ke qoşmağan. Anda qoşıp olasıñ."
+   ],
+   [
+    "Yazı tolumı?",
+    "Er vaqıt degil: uzun metinler qısqartıla. Yerinde oqu."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "hatıra abidesi",
+  "monument": "abide",
+  "artwork": "umumiy sanat eseri",
+  "plaque": "hatıra tahtası",
+  "statue": "heykel",
+  "bust": "büst",
+  "war_memorial": "cenk abidesi",
+  "sculpture": "skulptura",
+  "mural": "divar resmi",
+  "graffiti": "graffiti",
+  "mosaic": "mozaika",
+  "installation": "instâllâtsiya",
+  "stone": "taş",
+  "metal": "metall"
+ },
+ "filters": {
+  "plaque": "🪧 Tahtalar",
+  "statue": "🗿 Heykeller",
+  "art": "🎨 Sanat"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "tagline": "statuoj, memortabuloj kaj strata arto",
+ "singular": "Verko",
+ "fields": {
+  "historic": "Historia speco",
+  "tourism": "Speco",
+  "memorial": "Speco de memorigaĵo",
+  "artwork_type": "Speco de artaĵo",
+  "artist_name": "Artisto",
+  "start_date": "Datiĝas de",
+  "inscription": "Surskribo",
+  "material": "Materialo"
+ },
+ "reports": {
+  "ok": "✅ Surloke",
+  "damaged": "🔨 Difektita",
+  "missing": "❓ Malaperis"
+ },
+ "landing": {
+  "headline": "Kiu staras sur tiu piedestalo?",
+  "lead": "Statuoj, bustoj, tabuloj kaj publika arto en Rumanio, kun la detaloj registritaj en OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Dum promeno",
+    "Trovu la verkon plej proksiman al vi."
+   ],
+   [
+    "🔨",
+    "Vandalismo aŭ perdo",
+    "Notu, ke verko estas difektita aŭ malaperis."
+   ]
+  ],
+  "faq": [
+   [
+    "Kial al iuj mankas nomo aŭ artisto?",
+    "Ĉar neniu aldonis ilin al OpenStreetMap. Vi povas fari tion tie."
+   ],
+   [
+    "Ĉu la surskribo estas kompleta?",
+    "Ne ĉiam: longaj tekstoj estas mallongigitaj. Legu ĝin surloke."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memorigaĵo",
+  "monument": "monumento",
+  "artwork": "publika artaĵo",
+  "plaque": "tabulo",
+  "statue": "statuo",
+  "bust": "busto",
+  "war_memorial": "militmonumento",
+  "sculpture": "skulptaĵo",
+  "mural": "murpentraĵo",
+  "graffiti": "grafitio",
+  "mosaic": "mozaiko",
+  "installation": "instalaĵo",
+  "stone": "ŝtono",
+  "metal": "metalo"
+ },
+ "filters": {
+  "plaque": "🪧 Tabuloj",
+  "statue": "🗿 Statuoj",
+  "art": "🎨 Artaĵoj"
+ }
+}

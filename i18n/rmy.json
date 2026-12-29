@@ -1,0 +1,66 @@
+{
+ "tagline": "statùe, seripnasqe plàke thaj dromesqo arto",
+ "singular": "Buti",
+ "fields": {
+  "historic": "Historiko tipo",
+  "tourism": "Tipo",
+  "memorial": "Memorialosqo tipo",
+  "artwork_type": "Artosqi butăqo tipo",
+  "artist_name": "Artisto",
+  "start_date": "Andar",
+  "inscription": "Lekhavipen",
+  "material": "Materiàlo"
+ },
+ "reports": {
+  "ok": "✅ Po than",
+  "damaged": "🔨 Phagli",
+  "missing": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Kon si pe kodo piedestàlo?",
+  "lead": "Statùe, bustur, plàke thaj publikano arto ande Rumùnia, e detàlienca andar OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Po phiripen",
+    "Arakh i buti maj paśutni tuθar."
+   ],
+   [
+    "🔨",
+    "Phagipen vaj xasaripen",
+    "Śaj ramos kaj jekh buti si phagli vaj maj naj."
+   ]
+  ],
+  "faq": [
+   [
+    "Soske varesaven naj anav vaj artisto?",
+    "Kaj ńiko na thodăs len ande OpenStreetMap. Śaj keres kodo othe."
+   ],
+   [
+    "O lekhavipen si pherdo?",
+    "Na sagda: e lunge tekstur si skurcome. Drabar les po than."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memoriàlo",
+  "monument": "monumènto",
+  "artwork": "publikano arto",
+  "plaque": "plàka",
+  "statue": "statùa",
+  "bust": "bùsto",
+  "war_memorial": "marimasqo memoriàlo",
+  "sculpture": "skulptùra",
+  "mural": "zidosqo pintipen",
+  "graffiti": "graffiti",
+  "mosaic": "mozaiko",
+  "installation": "instalàcia",
+  "stone": "barr",
+  "metal": "metàlo"
+ },
+ "filters": {
+  "plaque": "🪧 Plàke",
+  "statue": "🗿 Statùe",
+  "art": "🎨 Arto"
+ }
+}

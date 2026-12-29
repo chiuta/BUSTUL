@@ -1,0 +1,66 @@
+{
+ "tagline": "彫像、記念プレート、ストリートアート",
+ "singular": "作品",
+ "fields": {
+  "historic": "史跡の種類",
+  "tourism": "種類",
+  "memorial": "記念物の種類",
+  "artwork_type": "作品の種類",
+  "artist_name": "作者",
+  "start_date": "年代",
+  "inscription": "碑文",
+  "material": "素材"
+ },
+ "reports": {
+  "ok": "✅ 現存",
+  "damaged": "🔨 破損",
+  "missing": "❓ なくなった"
+ },
+ "landing": {
+  "headline": "あの台座の人は誰？",
+  "lead": "ルーマニアの彫像、胸像、記念プレート、パブリックアートを、OpenStreetMapの情報とともに。",
+  "cards": [
+   [
+    "🚶",
+    "散歩のお供に",
+    "一番近い作品を探せます。"
+   ],
+   [
+    "🔨",
+    "破壊や消失",
+    "作品の破損や消失を記録できます。"
+   ]
+  ],
+  "faq": [
+   [
+    "名前や作者がないものがあるのはなぜ？",
+    "OpenStreetMapにまだ誰も登録していないためです。そちらで追加できます。"
+   ],
+   [
+    "碑文は全文ですか？",
+    "そうとは限りません。長い文章は省略されます。現地でご覧ください。"
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "記念物",
+  "monument": "記念碑",
+  "artwork": "パブリックアート",
+  "plaque": "記念プレート",
+  "statue": "彫像",
+  "bust": "胸像",
+  "war_memorial": "戦没者記念碑",
+  "sculpture": "彫刻",
+  "mural": "壁画",
+  "graffiti": "グラフィティ",
+  "mosaic": "モザイク",
+  "installation": "インスタレーション",
+  "stone": "石",
+  "metal": "金属"
+ },
+ "filters": {
+  "plaque": "🪧 プレート",
+  "statue": "🗿 彫像",
+  "art": "🎨 アート"
+ }
+}

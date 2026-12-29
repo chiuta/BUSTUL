@@ -1,0 +1,66 @@
+{
+ "tagline": "heykeller, anma plaketleri ve sokak sanatı",
+ "singular": "Eser",
+ "fields": {
+  "historic": "Tarihî tür",
+  "tourism": "Tür",
+  "memorial": "Anıt türü",
+  "artwork_type": "Eser türü",
+  "artist_name": "Sanatçı",
+  "start_date": "Tarihi",
+  "inscription": "Yazıt",
+  "material": "Malzeme"
+ },
+ "reports": {
+  "ok": "✅ Yerinde",
+  "damaged": "🔨 Hasarlı",
+  "missing": "❓ Kayıp"
+ },
+ "landing": {
+  "headline": "O kaidedeki kim?",
+  "lead": "Romanya'daki heykeller, büstler, plaketler ve kamusal sanat, OpenStreetMap'te kayıtlı ayrıntılarıyla.",
+  "cards": [
+   [
+    "🚶",
+    "Yürüyüşte",
+    "Sana en yakın eseri bul."
+   ],
+   [
+    "🔨",
+    "Tahribat ya da kayıp",
+    "Bir eserin hasarlı ya da kayıp olduğunu not et."
+   ]
+  ],
+  "faq": [
+   [
+    "Bazılarında neden ad ya da sanatçı yok?",
+    "Çünkü kimse bunları OpenStreetMap'e eklememiş. Sen orada ekleyebilirsin."
+   ],
+   [
+    "Yazıt tam mı?",
+    "Her zaman değil: uzun metinler kısaltılır. Yerinde oku."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "anıt",
+  "monument": "abide",
+  "artwork": "kamusal sanat eseri",
+  "plaque": "plaket",
+  "statue": "heykel",
+  "bust": "büst",
+  "war_memorial": "savaş anıtı",
+  "sculpture": "yontu",
+  "mural": "duvar resmi",
+  "graffiti": "grafiti",
+  "mosaic": "mozaik",
+  "installation": "enstalasyon",
+  "stone": "taş",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Plaketler",
+  "statue": "🗿 Heykeller",
+  "art": "🎨 Sanat eserleri"
+ }
+}

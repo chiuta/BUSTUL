@@ -1,0 +1,66 @@
+{
+ "tagline": "statuja, pllaka përkujtimore dhe art rruge",
+ "singular": "Vepër",
+ "fields": {
+  "historic": "Lloji historik",
+  "tourism": "Lloji",
+  "memorial": "Lloji i memorialit",
+  "artwork_type": "Lloji i veprës",
+  "artist_name": "Artisti",
+  "start_date": "Datohet",
+  "inscription": "Mbishkrimi",
+  "material": "Materiali"
+ },
+ "reports": {
+  "ok": "✅ Në vend",
+  "damaged": "🔨 E dëmtuar",
+  "missing": "❓ S'është më"
+ },
+ "landing": {
+  "headline": "Kush është mbi atë piedestal?",
+  "lead": "Statuja, buste, pllaka dhe art publik në Rumani, me hollësitë e shënuara në OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Gjatë shëtitjes",
+    "Gjej veprën më të afërt me ty."
+   ],
+   [
+    "🔨",
+    "Vandalizëm ose humbje",
+    "Shëno që një vepër është dëmtuar ose ka humbur."
+   ]
+  ],
+  "faq": [
+   [
+    "Pse disa s'kanë emër ose autor?",
+    "Sepse askush nuk i ka shtuar në OpenStreetMap. Mund ta bësh atje."
+   ],
+   [
+    "A është mbishkrimi i plotë?",
+    "Jo gjithmonë: tekstet e gjata shkurtohen. Lexoje në vend."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memorial",
+  "monument": "monument",
+  "artwork": "art publik",
+  "plaque": "pllakë",
+  "statue": "statujë",
+  "bust": "bust",
+  "war_memorial": "memorial lufte",
+  "sculpture": "skulpturë",
+  "mural": "pikturë murale",
+  "graffiti": "grafit",
+  "mosaic": "mozaik",
+  "installation": "instalacion",
+  "stone": "gur",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Pllaka",
+  "statue": "🗿 Statuja",
+  "art": "🎨 Vepra arti"
+ }
+}

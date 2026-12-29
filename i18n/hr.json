@@ -1,0 +1,66 @@
+{
+ "tagline": "kipovi, spomen-ploče i ulična umjetnost",
+ "singular": "Djelo",
+ "fields": {
+  "historic": "Povijesna vrsta",
+  "tourism": "Vrsta",
+  "memorial": "Vrsta spomen-obilježja",
+  "artwork_type": "Vrsta umjetnine",
+  "artist_name": "Autor",
+  "start_date": "Datira iz",
+  "inscription": "Natpis",
+  "material": "Materijal"
+ },
+ "reports": {
+  "ok": "✅ Na mjestu",
+  "damaged": "🔨 Oštećeno",
+  "missing": "❓ Nestalo"
+ },
+ "landing": {
+  "headline": "Tko je na tom postolju?",
+  "lead": "Kipovi, biste, ploče i javna umjetnost u Rumunjskoj, s pojedinostima zabilježenima u OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "U šetnji",
+    "Pronađi djelo koje ti je najbliže."
+   ],
+   [
+    "🔨",
+    "Vandalizam ili nestanak",
+    "Zabilježi da je djelo oštećeno ili da ga nema."
+   ]
+  ],
+  "faq": [
+   [
+    "Zašto neka djela nemaju naziv ili autora?",
+    "Zato što ih nitko nije dodao u OpenStreetMap. Možeš to učiniti tamo."
+   ],
+   [
+    "Je li natpis potpun?",
+    "Ne uvijek: dugi su tekstovi skraćeni. Pročitaj ga na licu mjesta."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "spomen-obilježje",
+  "monument": "spomenik",
+  "artwork": "javna umjetnina",
+  "plaque": "ploča",
+  "statue": "kip",
+  "bust": "bista",
+  "war_memorial": "ratni spomenik",
+  "sculpture": "skulptura",
+  "mural": "mural",
+  "graffiti": "grafit",
+  "mosaic": "mozaik",
+  "installation": "instalacija",
+  "stone": "kamen",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Ploče",
+  "statue": "🗿 Kipovi",
+  "art": "🎨 Umjetnine"
+ }
+}

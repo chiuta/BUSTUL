@@ -1,0 +1,66 @@
+{
+ "tagline": "sochy, pamätné tabule a street art",
+ "singular": "Dielo",
+ "fields": {
+  "historic": "Historický typ",
+  "tourism": "Typ",
+  "memorial": "Druh pamätníka",
+  "artwork_type": "Druh diela",
+  "artist_name": "Autor",
+  "start_date": "Datovanie",
+  "inscription": "Nápis",
+  "material": "Materiál"
+ },
+ "reports": {
+  "ok": "✅ Na mieste",
+  "damaged": "🔨 Poškodené",
+  "missing": "❓ Zmizlo"
+ },
+ "landing": {
+  "headline": "Kto to stojí na podstavci?",
+  "lead": "Sochy, busty, tabule a umenie vo verejnom priestore v Rumunsku s údajmi zapísanými v OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Na prechádzke",
+    "Nájdi dielo, ktoré je najbližšie."
+   ],
+   [
+    "🔨",
+    "Vandalizmus či strata",
+    "Zaznač, že dielo je poškodené alebo zmizlo."
+   ]
+  ],
+  "faq": [
+   [
+    "Prečo niektoré nemajú názov či autora?",
+    "Pretože ich nikto nedoplnil do OpenStreetMap. Môžeš to tam urobiť."
+   ],
+   [
+    "Je nápis úplný?",
+    "Nie vždy: dlhé texty sú skrátené. Prečítaj si ho na mieste."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "pamätník",
+  "monument": "monument",
+  "artwork": "umelecké dielo vo verejnom priestore",
+  "plaque": "pamätná tabuľa",
+  "statue": "socha",
+  "bust": "busta",
+  "war_memorial": "vojnový pamätník",
+  "sculpture": "skulptúra",
+  "mural": "nástenná maľba",
+  "graffiti": "graffiti",
+  "mosaic": "mozaika",
+  "installation": "inštalácia",
+  "stone": "kameň",
+  "metal": "kov"
+ },
+ "filters": {
+  "plaque": "🪧 Tabule",
+  "statue": "🗿 Sochy",
+  "art": "🎨 Umenie"
+ }
+}

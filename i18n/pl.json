@@ -1,0 +1,66 @@
+{
+ "tagline": "pomniki, tablice pamiątkowe i sztuka uliczna",
+ "singular": "Dzieło",
+ "fields": {
+  "historic": "Typ historyczny",
+  "tourism": "Typ",
+  "memorial": "Rodzaj upamiętnienia",
+  "artwork_type": "Rodzaj dzieła",
+  "artist_name": "Autor",
+  "start_date": "Datowanie",
+  "inscription": "Inskrypcja",
+  "material": "Materiał"
+ },
+ "reports": {
+  "ok": "✅ Na miejscu",
+  "damaged": "🔨 Uszkodzone",
+  "missing": "❓ Zniknęło"
+ },
+ "landing": {
+  "headline": "Kto stoi na tym cokole?",
+  "lead": "Pomniki, popiersia, tablice i sztuka publiczna w Rumunii, ze szczegółami zapisanymi w OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Na spacerze",
+    "Znajdź najbliższe dzieło."
+   ],
+   [
+    "🔨",
+    "Wandalizm lub zniknięcie",
+    "Zaznacz, że dzieło jest uszkodzone lub zniknęło."
+   ]
+  ],
+  "faq": [
+   [
+    "Dlaczego niektóre nie mają nazwy ani autora?",
+    "Bo nikt ich nie dodał do OpenStreetMap. Możesz to tam zrobić."
+   ],
+   [
+    "Czy inskrypcja jest pełna?",
+    "Nie zawsze: długie teksty są skracane. Przeczytaj na miejscu."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "miejsce pamięci",
+  "monument": "monument",
+  "artwork": "sztuka publiczna",
+  "plaque": "tablica",
+  "statue": "posąg",
+  "bust": "popiersie",
+  "war_memorial": "pomnik wojenny",
+  "sculpture": "rzeźba",
+  "mural": "mural",
+  "graffiti": "graffiti",
+  "mosaic": "mozaika",
+  "installation": "instalacja",
+  "stone": "kamień",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Tablice",
+  "statue": "🗿 Posągi",
+  "art": "🎨 Sztuka"
+ }
+}

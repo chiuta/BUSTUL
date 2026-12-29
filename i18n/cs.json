@@ -1,0 +1,66 @@
+{
+ "tagline": "sochy, pamětní desky a street art",
+ "singular": "Dílo",
+ "fields": {
+  "historic": "Historický typ",
+  "tourism": "Typ",
+  "memorial": "Typ pomníku",
+  "artwork_type": "Typ díla",
+  "artist_name": "Autor",
+  "start_date": "Pochází z",
+  "inscription": "Nápis",
+  "material": "Materiál"
+ },
+ "reports": {
+  "ok": "✅ Na místě",
+  "damaged": "🔨 Poškozené",
+  "missing": "❓ Zmizelo"
+ },
+ "landing": {
+  "headline": "Kdo to stojí na podstavci?",
+  "lead": "Sochy, busty, pamětní desky a veřejné umění v Rumunsku, s údaji zaznamenanými v OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Na procházce",
+    "Najděte nejbližší dílo."
+   ],
+   [
+    "🔨",
+    "Vandalismus nebo ztráta",
+    "Dejte vědět, že je dílo poškozené nebo zmizelo."
+   ]
+  ],
+  "faq": [
+   [
+    "Proč u některých chybí název či autor?",
+    "Protože je do OpenStreetMap nikdo nedoplnil. Můžete to tam udělat vy."
+   ],
+   [
+    "Je nápis celý?",
+    "Ne vždy: dlouhé texty se zkracují. Přečtěte si ho na místě."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "pomník",
+  "monument": "monument",
+  "artwork": "veřejné umělecké dílo",
+  "plaque": "pamětní deska",
+  "statue": "socha",
+  "bust": "busta",
+  "war_memorial": "válečný pomník",
+  "sculpture": "skulptura",
+  "mural": "nástěnná malba",
+  "graffiti": "graffiti",
+  "mosaic": "mozaika",
+  "installation": "instalace",
+  "stone": "kámen",
+  "metal": "kov"
+ },
+ "filters": {
+  "plaque": "🪧 Desky",
+  "statue": "🗿 Sochy",
+  "art": "🎨 Díla"
+ }
+}

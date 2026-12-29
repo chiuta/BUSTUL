@@ -1,0 +1,66 @@
+{
+ "tagline": "statuae, tabulae memoriales et ars viaria",
+ "singular": "Opus",
+ "fields": {
+  "historic": "Genus historicum",
+  "tourism": "Genus",
+  "memorial": "Genus memoriae",
+  "artwork_type": "Genus operis",
+  "artist_name": "Artifex",
+  "start_date": "Aetas",
+  "inscription": "Inscriptio",
+  "material": "Materia"
+ },
+ "reports": {
+  "ok": "✅ Suo loco",
+  "damaged": "🔨 Laesum",
+  "missing": "❓ Evanuit"
+ },
+ "landing": {
+  "headline": "Quis in illa basi stat?",
+  "lead": "Statuae, protomae, tabulae et ars publica in Romania, cum notis in OpenStreetMap relatis.",
+  "cards": [
+   [
+    "🚶",
+    "Inter ambulandum",
+    "Opus tibi proximum inveni."
+   ],
+   [
+    "🔨",
+    "Vastatio aut iactura",
+    "Nota opus laesum esse aut evanuisse."
+   ]
+  ],
+  "faq": [
+   [
+    "Cur quaedam nomine aut artifice carent?",
+    "Quia nemo ea in OpenStreetMap addidit. Illic id facere potes."
+   ],
+   [
+    "Estne inscriptio integra?",
+    "Non semper: textus longi decurtantur. In loco lege."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memoria",
+  "monument": "monumentum",
+  "artwork": "opus artis publicum",
+  "plaque": "tabula",
+  "statue": "statua",
+  "bust": "protome",
+  "war_memorial": "monumentum militum",
+  "sculpture": "sculptura",
+  "mural": "pictura muralis",
+  "graffiti": "graphitum",
+  "mosaic": "opus musivum",
+  "installation": "compositio artificiosa",
+  "stone": "lapis",
+  "metal": "metallum"
+ },
+ "filters": {
+  "plaque": "🪧 Tabulae",
+  "statue": "🗿 Statuae",
+  "art": "🎨 Opera artis"
+ }
+}

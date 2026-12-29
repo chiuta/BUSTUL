@@ -1,0 +1,66 @@
+{
+ "tagline": "statue, targhe commemorative e street art",
+ "singular": "Opera",
+ "fields": {
+  "historic": "Tipo storico",
+  "tourism": "Tipo",
+  "memorial": "Tipo di memoriale",
+  "artwork_type": "Tipo di opera",
+  "artist_name": "Artista",
+  "start_date": "Risale a",
+  "inscription": "Iscrizione",
+  "material": "Materiale"
+ },
+ "reports": {
+  "ok": "✅ Al suo posto",
+  "damaged": "🔨 Danneggiata",
+  "missing": "❓ Sparita"
+ },
+ "landing": {
+  "headline": "Chi c’è su quel piedistallo?",
+  "lead": "Statue, busti, targhe e arte pubblica in Romania, con i dettagli registrati in OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "A passeggio",
+    "Trova l’opera più vicina a te."
+   ],
+   [
+    "🔨",
+    "Vandalismo o scomparsa",
+    "Annota che un’opera è danneggiata o sparita."
+   ]
+  ],
+  "faq": [
+   [
+    "Perché alcune non hanno nome o autore?",
+    "Perché nessuno li ha inseriti in OpenStreetMap. Puoi farlo lì."
+   ],
+   [
+    "L’iscrizione è completa?",
+    "Non sempre: i testi lunghi sono tagliati. Leggila sul posto."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memoriale",
+  "monument": "monumento",
+  "artwork": "opera d’arte pubblica",
+  "plaque": "targa",
+  "statue": "statua",
+  "bust": "busto",
+  "war_memorial": "monumento ai caduti",
+  "sculpture": "scultura",
+  "mural": "murale",
+  "graffiti": "graffiti",
+  "mosaic": "mosaico",
+  "installation": "installazione",
+  "stone": "pietra",
+  "metal": "metallo"
+ },
+ "filters": {
+  "plaque": "🪧 Targhe",
+  "statue": "🗿 Statue",
+  "art": "🎨 Opere d’arte"
+ }
+}

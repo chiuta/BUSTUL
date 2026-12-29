@@ -1,0 +1,66 @@
+{
+ "tagline": "雕像、纪念牌和街头艺术",
+ "singular": "作品",
+ "fields": {
+  "historic": "历史类型",
+  "tourism": "类型",
+  "memorial": "纪念物类型",
+  "artwork_type": "艺术品类型",
+  "artist_name": "作者",
+  "start_date": "年代",
+  "inscription": "铭文",
+  "material": "材质"
+ },
+ "reports": {
+  "ok": "✅ 在原处",
+  "damaged": "🔨 受损",
+  "missing": "❓ 不见了"
+ },
+ "landing": {
+  "headline": "基座上的是谁？",
+  "lead": "罗马尼亚的雕像、胸像、纪念牌和公共艺术，附 OpenStreetMap 记录的详情。",
+  "cards": [
+   [
+    "🚶",
+    "散步时",
+    "找到离您最近的作品。"
+   ],
+   [
+    "🔨",
+    "破坏或丢失",
+    "记录作品受损或消失。"
+   ]
+  ],
+  "faq": [
+   [
+    "为什么有的没有名称或作者？",
+    "因为还没人添加到 OpenStreetMap。您可以去那里添加。"
+   ],
+   [
+    "铭文完整吗？",
+    "不一定：长文本会被截短。请到现场阅读。"
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "纪念物",
+  "monument": "纪念碑",
+  "artwork": "公共艺术品",
+  "plaque": "纪念牌",
+  "statue": "雕像",
+  "bust": "胸像",
+  "war_memorial": "战争纪念碑",
+  "sculpture": "雕塑",
+  "mural": "壁画",
+  "graffiti": "涂鸦",
+  "mosaic": "马赛克",
+  "installation": "装置",
+  "stone": "石",
+  "metal": "金属"
+ },
+ "filters": {
+  "plaque": "🪧 纪念牌",
+  "statue": "🗿 雕像",
+  "art": "🎨 艺术品"
+ }
+}
