@@ -1,0 +1,66 @@
+{
+ "tagline": "escultures, plaques i art urbà",
+ "singular": "Obra",
+ "fields": {
+  "historic": "Tipus històric",
+  "tourism": "Tipus",
+  "memorial": "Tipus de monument",
+  "artwork_type": "Tipus d'obra",
+  "artist_name": "Artista",
+  "start_date": "Època",
+  "inscription": "Inscripció",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ Hi és",
+  "damaged": "🔨 Deteriorat",
+  "missing": "❓ Desaparegut"
+ },
+ "landing": {
+  "headline": "Qui hi ha al pedestal?",
+  "lead": "Estàtues, bustos, plaques i art públic a Romania, amb els detalls anotats a OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "De passeig",
+    "Trobeu l'obra més propera."
+   ],
+   [
+    "🔨",
+    "Vandalisme o desaparició",
+    "Anoteu que una obra està malmesa o ha desaparegut."
+   ]
+  ],
+  "faq": [
+   [
+    "Per què algunes no tenen nom o artista?",
+    "Perquè ningú no els ha afegit a OpenStreetMap. Ho podeu fer allà."
+   ],
+   [
+    "La inscripció és completa?",
+    "No sempre: els textos llargs s'escurcen. Llegiu-la al lloc."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memorial",
+  "monument": "monument",
+  "artwork": "obra pública",
+  "plaque": "placa",
+  "statue": "estàtua",
+  "bust": "bust",
+  "war_memorial": "monument als caiguts",
+  "sculpture": "escultura",
+  "mural": "mural",
+  "graffiti": "grafit",
+  "mosaic": "mosaic",
+  "installation": "instal·lació",
+  "stone": "pedra",
+  "metal": "metall"
+ },
+ "filters": {
+  "plaque": "🪧 Placa",
+  "statue": "🗿 Estàtua",
+  "art": "🎨 Obra d'art"
+ }
+}
