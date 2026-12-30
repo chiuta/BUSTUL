@@ -1,0 +1,66 @@
+{
+ "tagline": "statwi, plakek kommemorattivi u arti fit-toroq",
+ "singular": "Xogħol",
+ "fields": {
+  "historic": "Tip storiku",
+  "tourism": "Tip",
+  "memorial": "Tip ta’ monument",
+  "artwork_type": "Tip ta’ xogħol tal-arti",
+  "artist_name": "Artist",
+  "start_date": "Data tax-xogħol",
+  "inscription": "Iskrizzjoni",
+  "material": "Materjal"
+ },
+ "reports": {
+  "ok": "✅ F’postu",
+  "damaged": "🔨 Bil-ħsara",
+  "missing": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Min hemm fuq dak il-pedestall?",
+  "lead": "Statwi, busti, plakek u arti pubblika fir-Rumanija, bid-dettalji rreġistrati f’OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Waqt mixja",
+    "Sib l-eqreb xogħol."
+   ],
+   [
+    "🔨",
+    "Vandaliżmu jew telf",
+    "Innota li xogħol ġarrab ħsara jew sparixxa."
+   ]
+  ],
+  "faq": [
+   [
+    "Għaliex xi wħud bla isem jew artist?",
+    "Għax ħadd ma żidhom f’OpenStreetMap. Tista’ tagħmel dan hemm."
+   ],
+   [
+    "L-iskrizzjoni sħiħa?",
+    "Mhux dejjem: testi twal jinqatgħu. Aqraha fuq il-post."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memorjal",
+  "monument": "monument",
+  "artwork": "xogħol tal-arti pubbliku",
+  "plaque": "plakka",
+  "statue": "statwa",
+  "bust": "bust",
+  "war_memorial": "monument tal-gwerra",
+  "sculpture": "skultura",
+  "mural": "mural",
+  "graffiti": "graffiti",
+  "mosaic": "mużajk",
+  "installation": "installazzjoni",
+  "stone": "ġebel",
+  "metal": "metall"
+ },
+ "filters": {
+  "plaque": "🪧 Plakek",
+  "statue": "🗿 Statwi",
+  "art": "🎨 Xogħlijiet tal-arti"
+ }
+}

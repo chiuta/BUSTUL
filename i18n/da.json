@@ -1,0 +1,66 @@
+{
+ "tagline": "statuer, mindeplader og gadekunst",
+ "singular": "Værk",
+ "fields": {
+  "historic": "Historisk type",
+  "tourism": "Type",
+  "memorial": "Type mindesmærke",
+  "artwork_type": "Type kunstværk",
+  "artist_name": "Kunstner",
+  "start_date": "Dateret til",
+  "inscription": "Indskrift",
+  "material": "Materiale"
+ },
+ "reports": {
+  "ok": "✅ På plads",
+  "damaged": "🔨 Beskadiget",
+  "missing": "❓ Væk"
+ },
+ "landing": {
+  "headline": "Hvem står på soklen?",
+  "lead": "Statuer, buster, plader og offentlig kunst i Rumænien med oplysningerne fra OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "På gåtur",
+    "Find det nærmeste værk."
+   ],
+   [
+    "🔨",
+    "Hærværk eller tab",
+    "Notér, at et værk er beskadiget eller væk."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvorfor mangler nogle navn eller kunstner?",
+    "Fordi ingen har tilføjet det i OpenStreetMap. Det kan du gøre dér."
+   ],
+   [
+    "Er indskriften komplet?",
+    "Ikke altid: lange tekster forkortes. Læs den på stedet."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "mindesmærke",
+  "monument": "monument",
+  "artwork": "offentligt kunstværk",
+  "plaque": "plade",
+  "statue": "statue",
+  "bust": "buste",
+  "war_memorial": "krigsmindesmærke",
+  "sculpture": "skulptur",
+  "mural": "vægmaleri",
+  "graffiti": "graffiti",
+  "mosaic": "mosaik",
+  "installation": "installation",
+  "stone": "sten",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Plader",
+  "statue": "🗿 Statuer",
+  "art": "🎨 Kunstværker"
+ }
+}

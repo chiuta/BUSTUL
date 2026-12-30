@@ -1,0 +1,66 @@
+{
+ "tagline": "statyer, minnestavlor och gatukonst",
+ "singular": "Verk",
+ "fields": {
+  "historic": "Historisk typ",
+  "tourism": "Typ",
+  "memorial": "Typ av minnesmärke",
+  "artwork_type": "Typ av konstverk",
+  "artist_name": "Konstnär",
+  "start_date": "Daterad",
+  "inscription": "Inskrift",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ På plats",
+  "damaged": "🔨 Skadad",
+  "missing": "❓ Borta"
+ },
+ "landing": {
+  "headline": "Vem står på sockeln?",
+  "lead": "Statyer, byster, tavlor och offentlig konst i Rumänien med uppgifterna från OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "På promenad",
+    "Hitta verket närmast dig."
+   ],
+   [
+    "🔨",
+    "Vandalism eller förlust",
+    "Notera att ett verk är skadat eller borta."
+   ]
+  ],
+  "faq": [
+   [
+    "Varför saknar vissa namn eller konstnär?",
+    "För att ingen har lagt in det i OpenStreetMap. Det kan du göra där."
+   ],
+   [
+    "Är inskriften fullständig?",
+    "Inte alltid: långa texter kortas. Läs den på plats."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "minnesmärke",
+  "monument": "monument",
+  "artwork": "offentligt konstverk",
+  "plaque": "tavla",
+  "statue": "staty",
+  "bust": "byst",
+  "war_memorial": "krigsminnesmärke",
+  "sculpture": "skulptur",
+  "mural": "väggmålning",
+  "graffiti": "graffiti",
+  "mosaic": "mosaik",
+  "installation": "installation",
+  "stone": "sten",
+  "metal": "metall"
+ },
+ "filters": {
+  "plaque": "🪧 Tavlor",
+  "statue": "🗿 Statyer",
+  "art": "🎨 Konstverk"
+ }
+}

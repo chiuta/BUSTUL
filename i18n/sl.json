@@ -1,0 +1,66 @@
+{
+ "tagline": "kipi, spominske plošče in ulična umetnost",
+ "singular": "Delo",
+ "fields": {
+  "historic": "Zgodovinska vrsta",
+  "tourism": "Vrsta",
+  "memorial": "Vrsta spomenika",
+  "artwork_type": "Vrsta umetnine",
+  "artist_name": "Umetnik",
+  "start_date": "Iz leta",
+  "inscription": "Napis",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ Na mestu",
+  "damaged": "🔨 Poškodovano",
+  "missing": "❓ Ni več"
+ },
+ "landing": {
+  "headline": "Kdo stoji na tem podstavku?",
+  "lead": "Kipi, doprsni kipi, plošče in javna umetnost v Romuniji s podatki iz OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Na sprehodu",
+    "Poiščite najbližje delo."
+   ],
+   [
+    "🔨",
+    "Vandalizem ali izguba",
+    "Zabeležite, da je delo poškodovano ali izginilo."
+   ]
+  ],
+  "faq": [
+   [
+    "Zakaj pri nekaterih ni imena ali avtorja?",
+    "Ker jih še nihče ni dodal v OpenStreetMap. To lahko storite tam."
+   ],
+   [
+    "Je napis celoten?",
+    "Ne vedno: dolga besedila so skrajšana. Preberite ga na mestu."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "spominsko obeležje",
+  "monument": "spomenik",
+  "artwork": "javna umetnina",
+  "plaque": "plošča",
+  "statue": "kip",
+  "bust": "doprsni kip",
+  "war_memorial": "vojni spomenik",
+  "sculpture": "skulptura",
+  "mural": "stenska slika",
+  "graffiti": "grafit",
+  "mosaic": "mozaik",
+  "installation": "instalacija",
+  "stone": "kamen",
+  "metal": "kovina"
+ },
+ "filters": {
+  "plaque": "🪧 Plošče",
+  "statue": "🗿 Kipi",
+  "art": "🎨 Umetnine"
+ }
+}

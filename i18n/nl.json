@@ -1,0 +1,66 @@
+{
+ "tagline": "standbeelden, gedenkplaten en straatkunst",
+ "singular": "Werk",
+ "fields": {
+  "historic": "Historisch type",
+  "tourism": "Type",
+  "memorial": "Soort gedenkteken",
+  "artwork_type": "Soort kunstwerk",
+  "artist_name": "Kunstenaar",
+  "start_date": "Dateert van",
+  "inscription": "Opschrift",
+  "material": "Materiaal"
+ },
+ "reports": {
+  "ok": "✅ Aanwezig",
+  "damaged": "🔨 Beschadigd",
+  "missing": "❓ Verdwenen"
+ },
+ "landing": {
+  "headline": "Wie staat er op die sokkel?",
+  "lead": "Standbeelden, bustes, platen en kunst in de openbare ruimte in Roemenië, met de gegevens uit OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Tijdens een wandeling",
+    "Vind het dichtstbijzijnde werk."
+   ],
+   [
+    "🔨",
+    "Vandalisme of verlies",
+    "Noteer dat een werk beschadigd of verdwenen is."
+   ]
+  ],
+  "faq": [
+   [
+    "Waarom ontbreekt soms de naam of kunstenaar?",
+    "Omdat niemand ze in OpenStreetMap heeft gezet. Dat kun jij daar doen."
+   ],
+   [
+    "Is het opschrift volledig?",
+    "Niet altijd: lange teksten worden ingekort. Lees het ter plaatse."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "gedenkteken",
+  "monument": "monument",
+  "artwork": "openbaar kunstwerk",
+  "plaque": "plaquette",
+  "statue": "standbeeld",
+  "bust": "buste",
+  "war_memorial": "oorlogsmonument",
+  "sculpture": "sculptuur",
+  "mural": "muurschildering",
+  "graffiti": "graffiti",
+  "mosaic": "mozaïek",
+  "installation": "installatie",
+  "stone": "steen",
+  "metal": "metaal"
+ },
+ "filters": {
+  "plaque": "🪧 Platen",
+  "statue": "🗿 Standbeelden",
+  "art": "🎨 Kunstwerken"
+ }
+}

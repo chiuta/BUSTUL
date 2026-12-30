@@ -1,0 +1,66 @@
+{
+ "tagline": "statujas, piemiņas plāksnes un ielu māksla",
+ "singular": "Darbs",
+ "fields": {
+  "historic": "Vēsturiskais tips",
+  "tourism": "Tips",
+  "memorial": "Piemiņas zīmes tips",
+  "artwork_type": "Mākslas darba tips",
+  "artist_name": "Mākslinieks",
+  "start_date": "Datējums",
+  "inscription": "Uzraksts",
+  "material": "Materiāls"
+ },
+ "reports": {
+  "ok": "✅ Uz vietas",
+  "damaged": "🔨 Bojāts",
+  "missing": "❓ Pazudis"
+ },
+ "landing": {
+  "headline": "Kas stāv uz tā postamenta?",
+  "lead": "Statujas, krūšutēli, plāksnes un publiskā māksla Rumānijā ar OpenStreetMap ierakstīto informāciju.",
+  "cards": [
+   [
+    "🚶",
+    "Pastaigā",
+    "Atrodi tuvāko darbu."
+   ],
+   [
+    "🔨",
+    "Vandālisms vai zudums",
+    "Atzīmē, ka darbs ir bojāts vai pazudis."
+   ]
+  ],
+  "faq": [
+   [
+    "Kāpēc dažiem nav nosaukuma vai autora?",
+    "Jo neviens tos nav pievienojis OpenStreetMap. Tu to vari izdarīt tur."
+   ],
+   [
+    "Vai uzraksts ir pilns?",
+    "Ne vienmēr: gari teksti tiek saīsināti. Izlasi uz vietas."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "piemiņas zīme",
+  "monument": "piemineklis",
+  "artwork": "publisks mākslas darbs",
+  "plaque": "plāksne",
+  "statue": "statuja",
+  "bust": "krūšutēls",
+  "war_memorial": "kara piemineklis",
+  "sculpture": "skulptūra",
+  "mural": "sienas gleznojums",
+  "graffiti": "grafiti",
+  "mosaic": "mozaīka",
+  "installation": "instalācija",
+  "stone": "akmens",
+  "metal": "metāls"
+ },
+ "filters": {
+  "plaque": "🪧 Plāksnes",
+  "statue": "🗿 Statujas",
+  "art": "🎨 Mākslas darbi"
+ }
+}

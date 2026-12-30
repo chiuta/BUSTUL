@@ -1,0 +1,66 @@
+{
+ "tagline": "dealbha, plaiceanna cuimhneacháin agus ealaín sráide",
+ "singular": "Saothar",
+ "fields": {
+  "historic": "Cineál stairiúil",
+  "tourism": "Cineál",
+  "memorial": "Cineál leachta",
+  "artwork_type": "Cineál saothair ealaíne",
+  "artist_name": "Ealaíontóir",
+  "start_date": "Dáta an tsaothair",
+  "inscription": "Inscríbhinn",
+  "material": "Ábhar"
+ },
+ "reports": {
+  "ok": "✅ Ina áit",
+  "damaged": "🔨 Damáiste",
+  "missing": "❓ Imithe"
+ },
+ "landing": {
+  "headline": "Cé atá ar an seastán sin?",
+  "lead": "Dealbha, busta, plaiceanna agus ealaín phoiblí sa Rómáin, leis na sonraí atá in OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Ar siúlóid",
+    "Aimsigh an saothar is gaire duit."
+   ],
+   [
+    "🔨",
+    "Loitiméireacht nó caillteanas",
+    "Tabhair faoi deara go bhfuil saothar damáiste nó imithe."
+   ]
+  ],
+  "faq": [
+   [
+    "Cén fáth nach bhfuil ainm ná ealaíontóir ar chuid acu?",
+    "Mar níor chuir aon duine in OpenStreetMap iad. Is féidir leatsa é a dhéanamh ansin."
+   ],
+   [
+    "An bhfuil an inscríbhinn iomlán?",
+    "Ní i gcónaí: giorraítear téacsanna fada. Léigh ar an láthair í."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "cuimhneachán",
+  "monument": "séadchomhartha",
+  "artwork": "saothar ealaíne poiblí",
+  "plaque": "plaic",
+  "statue": "dealbh",
+  "bust": "busta",
+  "war_memorial": "leacht cogaidh",
+  "sculpture": "dealbhóireacht",
+  "mural": "múrphictiúr",
+  "graffiti": "graifítí",
+  "mosaic": "mósáic",
+  "installation": "suiteán",
+  "stone": "cloch",
+  "metal": "miotal"
+ },
+ "filters": {
+  "plaque": "🪧 Plaiceanna",
+  "statue": "🗿 Dealbha",
+  "art": "🎨 Saothair ealaíne"
+ }
+}

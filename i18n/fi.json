@@ -1,0 +1,66 @@
+{
+ "tagline": "patsaat, muistolaatat ja katutaide",
+ "singular": "Teos",
+ "fields": {
+  "historic": "Historiallinen tyyppi",
+  "tourism": "Tyyppi",
+  "memorial": "Muistomerkin tyyppi",
+  "artwork_type": "Taideteoksen tyyppi",
+  "artist_name": "Taiteilija",
+  "start_date": "Ajoitus",
+  "inscription": "Kaiverrus",
+  "material": "Materiaali"
+ },
+ "reports": {
+  "ok": "✅ Paikallaan",
+  "damaged": "🔨 Vaurioitunut",
+  "missing": "❓ Kadonnut"
+ },
+ "landing": {
+  "headline": "Kuka seisoo jalustalla?",
+  "lead": "Romanian patsaat, rintakuvat, laatat ja julkinen taide OpenStreetMapiin kirjattuine tietoineen.",
+  "cards": [
+   [
+    "🚶",
+    "Kävelyllä",
+    "Löydä lähin teos."
+   ],
+   [
+    "🔨",
+    "Ilkivalta tai katoaminen",
+    "Merkitse, että teos on vaurioitunut tai kadonnut."
+   ]
+  ],
+  "faq": [
+   [
+    "Miksi joiltakin puuttuu nimi tai tekijä?",
+    "Koska kukaan ei ole lisännyt niitä OpenStreetMapiin. Sinä voit tehdä sen siellä."
+   ],
+   [
+    "Onko kaiverrus kokonainen?",
+    "Ei aina: pitkiä tekstejä lyhennetään. Lue se paikan päällä."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "muistomerkki",
+  "monument": "monumentti",
+  "artwork": "julkinen taideteos",
+  "plaque": "laatta",
+  "statue": "patsas",
+  "bust": "rintakuva",
+  "war_memorial": "sotamuistomerkki",
+  "sculpture": "veistos",
+  "mural": "seinämaalaus",
+  "graffiti": "graffiti",
+  "mosaic": "mosaiikki",
+  "installation": "installaatio",
+  "stone": "kivi",
+  "metal": "metalli"
+ },
+ "filters": {
+  "plaque": "🪧 Laatat",
+  "statue": "🗿 Patsaat",
+  "art": "🎨 Taideteokset"
+ }
+}

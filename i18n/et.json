@@ -1,0 +1,66 @@
+{
+ "tagline": "kujud, mälestustahvlid ja tänavakunst",
+ "singular": "Teos",
+ "fields": {
+  "historic": "Ajalooline tüüp",
+  "tourism": "Tüüp",
+  "memorial": "Mälestusmärgi tüüp",
+  "artwork_type": "Kunstiteose tüüp",
+  "artist_name": "Kunstnik",
+  "start_date": "Pärineb aastast",
+  "inscription": "Raidkiri",
+  "material": "Materjal"
+ },
+ "reports": {
+  "ok": "✅ Paigas",
+  "damaged": "🔨 Kahjustatud",
+  "missing": "❓ Kadunud"
+ },
+ "landing": {
+  "headline": "Kes seal postamendil seisab?",
+  "lead": "Rumeenia kujud, büstid, tahvlid ja avalik kunst OpenStreetMapis kirjas olevate andmetega.",
+  "cards": [
+   [
+    "🚶",
+    "Jalutuskäigul",
+    "Leia lähim teos."
+   ],
+   [
+    "🔨",
+    "Vandalism või kadumine",
+    "Märgi, et teos on kahjustatud või kadunud."
+   ]
+  ],
+  "faq": [
+   [
+    "Miks mõnel puudub nimi või autor?",
+    "Sest keegi pole neid OpenStreetMapi lisanud. Sina saad seda seal teha."
+   ],
+   [
+    "Kas raidkiri on täielik?",
+    "Mitte alati: pikki tekste lühendatakse. Loe kohapeal."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "mälestusmärk",
+  "monument": "monument",
+  "artwork": "avalik kunstiteos",
+  "plaque": "tahvel",
+  "statue": "kuju",
+  "bust": "büst",
+  "war_memorial": "sõjamälestusmärk",
+  "sculpture": "skulptuur",
+  "mural": "seinamaal",
+  "graffiti": "grafiti",
+  "mosaic": "mosaiik",
+  "installation": "installatsioon",
+  "stone": "kivi",
+  "metal": "metall"
+ },
+ "filters": {
+  "plaque": "🪧 Tahvlid",
+  "statue": "🗿 Kujud",
+  "art": "🎨 Kunstiteosed"
+ }
+}

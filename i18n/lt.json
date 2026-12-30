@@ -1,0 +1,66 @@
+{
+ "tagline": "statulos, atminimo lentos ir gatvės menas",
+ "singular": "Kūrinys",
+ "fields": {
+  "historic": "Istorinis tipas",
+  "tourism": "Tipas",
+  "memorial": "Paminklo tipas",
+  "artwork_type": "Meno kūrinio tipas",
+  "artist_name": "Menininkas",
+  "start_date": "Datuojama",
+  "inscription": "Įrašas",
+  "material": "Medžiaga"
+ },
+ "reports": {
+  "ok": "✅ Vietoje",
+  "damaged": "🔨 Apgadinta",
+  "missing": "❓ Dingusi"
+ },
+ "landing": {
+  "headline": "Kas stovi ant to postamento?",
+  "lead": "Statulos, biustai, lentos ir viešasis menas Rumunijoje su OpenStreetMap įrašyta informacija.",
+  "cards": [
+   [
+    "🚶",
+    "Pasivaikščiojant",
+    "Raskite artimiausią kūrinį."
+   ],
+   [
+    "🔨",
+    "Vandalizmas ar praradimas",
+    "Pažymėkite, kad kūrinys apgadintas ar dingo."
+   ]
+  ],
+  "faq": [
+   [
+    "Kodėl kai kurių nėra pavadinimo ar autoriaus?",
+    "Nes niekas jų neįrašė į OpenStreetMap. Galite tai padaryti ten."
+   ],
+   [
+    "Ar įrašas pilnas?",
+    "Ne visada: ilgi tekstai sutrumpinami. Perskaitykite vietoje."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "memorialas",
+  "monument": "paminklas",
+  "artwork": "viešas meno kūrinys",
+  "plaque": "atminimo lenta",
+  "statue": "statula",
+  "bust": "biustas",
+  "war_memorial": "karo paminklas",
+  "sculpture": "skulptūra",
+  "mural": "sienų tapyba",
+  "graffiti": "grafitis",
+  "mosaic": "mozaika",
+  "installation": "instaliacija",
+  "stone": "akmuo",
+  "metal": "metalas"
+ },
+ "filters": {
+  "plaque": "🪧 Lentos",
+  "statue": "🗿 Statulos",
+  "art": "🎨 Meno kūriniai"
+ }
+}
