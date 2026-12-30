@@ -1,0 +1,66 @@
+{
+ "tagline": "heykəllər, xatirə lövhələri və küçə sənəti",
+ "singular": "Əsər",
+ "fields": {
+  "historic": "Tarixi növ",
+  "tourism": "Növ",
+  "memorial": "Abidənin növü",
+  "artwork_type": "Sənət əsərinin növü",
+  "artist_name": "Rəssam",
+  "start_date": "Yaranma tarixi",
+  "inscription": "Yazı",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ Yerindədir",
+  "damaged": "🔨 Zədələnib",
+  "missing": "❓ Yoxdur"
+ },
+ "landing": {
+  "headline": "O postamentdəki kimdir?",
+  "lead": "Rumıniyadakı heykəllər, büstlər, lövhələr və ictimai sənət əsərləri, OpenStreetMap-də qeyd edilmiş təfərrüatlarla.",
+  "cards": [
+   [
+    "🚶",
+    "Gəzintidə",
+    "Sizə ən yaxın əsəri tapın."
+   ],
+   [
+    "🔨",
+    "Vandalizm və ya itki",
+    "Bir əsərin zədələndiyini və ya yoxa çıxdığını qeyd edin."
+   ]
+  ],
+  "faq": [
+   [
+    "Niyə bəzilərinin adı və ya müəllifi yoxdur?",
+    "Çünki heç kim onları OpenStreetMap-ə əlavə etməyib. Bunu orada siz edə bilərsiniz."
+   ],
+   [
+    "Yazı tamdırmı?",
+    "Həmişə yox: uzun mətnlər qısaldılır. Yerində oxuyun."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "xatirə abidəsi",
+  "monument": "abidə",
+  "artwork": "ictimai sənət əsəri",
+  "plaque": "lövhə",
+  "statue": "heykəl",
+  "bust": "büst",
+  "war_memorial": "müharibə abidəsi",
+  "sculpture": "skulptura",
+  "mural": "divar rəsmi",
+  "graffiti": "qraffiti",
+  "mosaic": "mozaika",
+  "installation": "instalyasiya",
+  "stone": "daş",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Lövhələr",
+  "statue": "🗿 Heykəllər",
+  "art": "🎨 Sənət əsərləri"
+ }
+}

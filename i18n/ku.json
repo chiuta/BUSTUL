@@ -1,0 +1,66 @@
+{
+ "tagline": "peyker, lewheyên bîranînê û hunera kolanan",
+ "singular": "Berhem",
+ "fields": {
+  "historic": "Cureyê dîrokî",
+  "tourism": "Cure",
+  "memorial": "Cureyê bîrdariyê",
+  "artwork_type": "Cureyê berhema hunerî",
+  "artist_name": "Hunermend",
+  "start_date": "Ji dîroka",
+  "inscription": "Nivîsa li ser",
+  "material": "Madde"
+ },
+ "reports": {
+  "ok": "✅ Li cihê xwe ye",
+  "damaged": "🔨 Xerabûyî",
+  "missing": "❓ Wenda bûye"
+ },
+ "landing": {
+  "headline": "Li ser wî bingehî kî ye?",
+  "lead": "Li Romanyayê peyker, bust, lewhe û hunera giştî, bi hûrguliyên ku di OpenStreetMap de hatine tomarkirin.",
+  "cards": [
+   [
+    "🚶",
+    "Di gerekê de",
+    "Berhema herî nêzîkî xwe bibîne."
+   ],
+   [
+    "🔨",
+    "Vandalîzm an wendabûn",
+    "Ragihîne ku berhemek xerabûye an wenda bûye."
+   ]
+  ],
+  "faq": [
+   [
+    "Çima li hin ji wan nav an hunermend tune?",
+    "Ji ber ku kesî ew li OpenStreetMap zêde nekirine. Tu dikarî li wir bikî."
+   ],
+   [
+    "Nivîsa li ser temam e?",
+    "Ne her tim: nivîsên dirêj tên kurtkirin. Li cihê wê bixwîne."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "bîrdarî",
+  "monument": "abîde",
+  "artwork": "berhema hunerî ya giştî",
+  "plaque": "lewhe",
+  "statue": "peyker",
+  "bust": "bust",
+  "war_memorial": "bîrdariya şer",
+  "sculpture": "heykel",
+  "mural": "nîgara dîwarî",
+  "graffiti": "grafîtî",
+  "mosaic": "mozaîk",
+  "installation": "enstalasyon",
+  "stone": "kevir",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Lewhe",
+  "statue": "🗿 Peyker",
+  "art": "🎨 Berhemên hunerî"
+ }
+}

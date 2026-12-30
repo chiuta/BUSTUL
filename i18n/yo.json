@@ -1,0 +1,66 @@
+{
+ "tagline": "àwọn ère, àwo ìrántí àti iṣẹ́ ọnà ojú pópó",
+ "singular": "Iṣẹ́ ọnà",
+ "fields": {
+  "historic": "Irú ìtàn",
+  "tourism": "Irú",
+  "memorial": "Irú ìrántí",
+  "artwork_type": "Irú iṣẹ́ ọnà",
+  "artist_name": "Oníṣẹ́ ọnà",
+  "start_date": "Ó wà láti",
+  "inscription": "Àkọlé tí a fín",
+  "material": "Ohun tí a fi ṣe é"
+ },
+ "reports": {
+  "ok": "✅ Ó wà ní àyè rẹ̀",
+  "damaged": "🔨 Ó bàjẹ́",
+  "missing": "❓ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Ta ló wà lórí pèpéle ère yẹn?",
+  "lead": "Àwọn ère, ère àyà, àwo ìrántí àti iṣẹ́ ọnà gbangba ní Romania, pẹ̀lú àlàyé tí a kọ sínú OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Nígbà ìrìn",
+    "Wá iṣẹ́ ọnà tó súnmọ́ ọ jù."
+   ],
+   [
+    "🔨",
+    "Ìbàjẹ́ àmọ̀ọ́mọ̀ṣe tàbí ìpàdánù",
+    "Ṣàkíyèsí pé iṣẹ́ ọnà kan bàjẹ́ tàbí kò sí mọ́."
+   ]
+  ],
+  "faq": [
+   [
+    "Kí ló dé tí àwọn kan kò ní orúkọ tàbí oníṣẹ́ ọnà?",
+    "Nítorí pé ẹnikẹ́ni kò tíì fi wọ́n kún OpenStreetMap. O lè ṣe bẹ́ẹ̀ níbẹ̀."
+   ],
+   [
+    "Ṣé àkọlé náà pé?",
+    "Kì í ṣe nígbà gbogbo: a máa ń gé ọ̀rọ̀ gígùn kúrú. Kà á ní ojú ibi náà."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "ìrántí",
+  "monument": "ohun ìrántí ńlá",
+  "artwork": "iṣẹ́ ọnà gbangba",
+  "plaque": "àwo ìrántí",
+  "statue": "ère",
+  "bust": "ère àyà",
+  "war_memorial": "ìrántí ogun",
+  "sculpture": "ère gbígbẹ́",
+  "mural": "àwòrán ara ògiri",
+  "graffiti": "graffiti",
+  "mosaic": "mosaic",
+  "installation": "iṣẹ́ ọnà àgbékalẹ̀",
+  "stone": "òkúta",
+  "metal": "irin"
+ },
+ "filters": {
+  "plaque": "🪧 Àwọn àwo ìrántí",
+  "statue": "🗿 Àwọn ère",
+  "art": "🎨 Àwọn iṣẹ́ ọnà"
+ }
+}

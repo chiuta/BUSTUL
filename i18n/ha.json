@@ -1,0 +1,66 @@
+{
+ "tagline": "mutum-mutumi, allunan tunawa da zanen titi",
+ "singular": "Aikin fasaha",
+ "fields": {
+  "historic": "Irin tarihi",
+  "tourism": "Iri",
+  "memorial": "Irin abin tunawa",
+  "artwork_type": "Irin aikin fasaha",
+  "artist_name": "Mai fasaha",
+  "start_date": "Ya samo asali daga",
+  "inscription": "Rubutun da ke kai",
+  "material": "Kayan da aka yi shi"
+ },
+ "reports": {
+  "ok": "✅ Yana nan",
+  "damaged": "🔨 Ya lalace",
+  "missing": "❓ Ya ɓace"
+ },
+ "landing": {
+  "headline": "Wane ne a kan wannan dandamali?",
+  "lead": "Mutum-mutumi, rabin mutum-mutumi, allunan tunawa da fasahar jama'a a Romania, tare da bayanan da aka rubuta a OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Yayin yawo",
+    "Nemo aikin fasaha mafi kusa da kai."
+   ],
+   [
+    "🔨",
+    "Lalatawa ko ɓacewa",
+    "Nuna cewa wani aiki ya lalace ko ya ɓace."
+   ]
+  ],
+  "faq": [
+   [
+    "Me ya sa wasu ba su da suna ko mai fasaha?",
+    "Domin babu wanda ya ƙara su a OpenStreetMap. Za ka iya yin hakan a can."
+   ],
+   [
+    "Shin rubutun ya cika?",
+    "Ba koyaushe ba: ana yanke dogayen rubutu. Karanta shi a wurin."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "abin tunawa",
+  "monument": "babban abin tarihi",
+  "artwork": "aikin fasaha na jama'a",
+  "plaque": "allon tunawa",
+  "statue": "mutum-mutumi",
+  "bust": "rabin mutum-mutumi",
+  "war_memorial": "abin tunawa da yaƙi",
+  "sculpture": "sassaƙa",
+  "mural": "zanen bango",
+  "graffiti": "rubutun bango",
+  "mosaic": "mosaic",
+  "installation": "shigarwar fasaha",
+  "stone": "dutse",
+  "metal": "ƙarfe"
+ },
+ "filters": {
+  "plaque": "🪧 Allunan tunawa",
+  "statue": "🗿 Mutum-mutumi",
+  "art": "🎨 Ayyukan fasaha"
+ }
+}

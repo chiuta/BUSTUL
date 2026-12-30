@@ -1,0 +1,66 @@
+{
+ "tagline": "taallooyin, looxyo xusuus iyo farshaxanka waddooyinka",
+ "singular": "Shaqada farshaxanka",
+ "fields": {
+  "historic": "Nooca taariikhiga ah",
+  "tourism": "Nooca",
+  "memorial": "Nooca xuska",
+  "artwork_type": "Nooca farshaxanka",
+  "artist_name": "Farshaxan-yahan",
+  "start_date": "Waxay taariikhdeedu tahay",
+  "inscription": "Qoraalka ku xardhan",
+  "material": "Walaxda"
+ },
+ "reports": {
+  "ok": "✅ Meeshiisii ayuu joogaa",
+  "damaged": "🔨 Wuu dhaawacan yahay",
+  "missing": "❓ Ma joogo"
+ },
+ "landing": {
+  "headline": "Yaa saaran taalladaas?",
+  "lead": "Taallooyin, sawir-xabadeedyo, looxyo iyo farshaxanka dadweynaha ee Romania, oo leh faahfaahinta ku diiwaangashan OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Socod gudihiis",
+    "Hel farshaxanka kuugu dhow."
+   ],
+   [
+    "🔨",
+    "Burburin ama lumitaan",
+    "Diiwaangeli in farshaxan dhaawacmay ama maqan yahay."
+   ]
+  ],
+  "faq": [
+   [
+    "Maxaa qaarkood aan magac ama farshaxan-yahan lahayn?",
+    "Sababtoo ah cidna kuma darin OpenStreetMap. Halkaas ayaad ku dari kartaa."
+   ],
+   [
+    "Qoraalka xardhan ma dhammaystiran yahay?",
+    "Mar walba maaha: qoraallada dhaadheer waa la soo gaabiyaa. Goobta ku akhri."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "xus",
+  "monument": "taallo qaran",
+  "artwork": "farshaxan dadweyne",
+  "plaque": "loox xusuus",
+  "statue": "taallo",
+  "bust": "sawir-xabadeed",
+  "war_memorial": "xuska dagaalka",
+  "sculpture": "farshaxan qoran",
+  "mural": "sawir-derbi",
+  "graffiti": "graffiti",
+  "mosaic": "mosaic",
+  "installation": "rakibaad farshaxan",
+  "stone": "dhagax",
+  "metal": "bir"
+ },
+ "filters": {
+  "plaque": "🪧 Looxyo",
+  "statue": "🗿 Taallooyin",
+  "art": "🎨 Farshaxanno"
+ }
+}

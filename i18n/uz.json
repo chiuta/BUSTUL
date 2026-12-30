@@ -1,0 +1,66 @@
+{
+ "tagline": "haykallar, yodgorlik lavhalari va koʻcha sanʼati",
+ "singular": "Asar",
+ "fields": {
+  "historic": "Tarixiy turi",
+  "tourism": "Turi",
+  "memorial": "Yodgorlik turi",
+  "artwork_type": "Sanʼat asari turi",
+  "artist_name": "Rassom",
+  "start_date": "Yaratilgan sanasi",
+  "inscription": "Yozuv",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ Joyida",
+  "damaged": "🔨 Shikastlangan",
+  "missing": "❓ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Oʻsha poydevorda kim turibdi?",
+  "lead": "Ruminiyadagi haykallar, byustlar, lavhalar va ommaviy sanʼat asarlari, OpenStreetMapʼda qayd etilgan tafsilotlari bilan.",
+  "cards": [
+   [
+    "🚶",
+    "Sayr paytida",
+    "Sizga eng yaqin asarni toping."
+   ],
+   [
+    "🔨",
+    "Vandalizm yoki yoʻqolish",
+    "Asar shikastlangani yoki yoʻqolganini qayd eting."
+   ]
+  ],
+  "faq": [
+   [
+    "Nega baʼzilarida nom yoki muallif yoʻq?",
+    "Chunki hali hech kim ularni OpenStreetMapʼga qoʻshmagan. Buni oʻsha yerda oʻzingiz qilishingiz mumkin."
+   ],
+   [
+    "Yozuv toʻliqmi?",
+    "Har doim ham emas: uzun matnlar qisqartiriladi. Uni joyida oʻqing."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "yodgorlik",
+  "monument": "monument",
+  "artwork": "ommaviy sanʼat asari",
+  "plaque": "lavha",
+  "statue": "haykal",
+  "bust": "byust",
+  "war_memorial": "urush yodgorligi",
+  "sculpture": "haykaltaroshlik asari",
+  "mural": "devoriy rasm",
+  "graffiti": "graffiti",
+  "mosaic": "mozaika",
+  "installation": "installyatsiya",
+  "stone": "tosh",
+  "metal": "metall"
+ },
+ "filters": {
+  "plaque": "🪧 Lavhalar",
+  "statue": "🗿 Haykallar",
+  "art": "🎨 Sanʼat asarlari"
+ }
+}

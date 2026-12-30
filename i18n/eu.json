@@ -1,0 +1,66 @@
+{
+ "tagline": "estatuak, oroitzapen-plakak eta kale-artea",
+ "singular": "Lana",
+ "fields": {
+  "historic": "Mota historikoa",
+  "tourism": "Mota",
+  "memorial": "Oroitarri mota",
+  "artwork_type": "Artelan mota",
+  "artist_name": "Artista",
+  "start_date": "Data",
+  "inscription": "Inskripzioa",
+  "material": "Materiala"
+ },
+ "reports": {
+  "ok": "✅ Bere lekuan",
+  "damaged": "🔨 Hondatuta",
+  "missing": "❓ Desagertuta"
+ },
+ "landing": {
+  "headline": "Nor dago idulki horretan?",
+  "lead": "Errumaniako estatuak, bustoak, plakak eta arte publikoa, OpenStreetMap-en jasotako xehetasunekin.",
+  "cards": [
+   [
+    "🚶",
+    "Paseoan",
+    "Bilatu zugandik hurbilen dagoen lana."
+   ],
+   [
+    "🔨",
+    "Bandalismoa edo galera",
+    "Jakinarazi lan bat hondatuta edo desagertuta dagoela."
+   ]
+  ],
+  "faq": [
+   [
+    "Zergatik ez dute batzuek izenik edo artistarik?",
+    "Inork ez dituelako gehitu OpenStreetMap-en. Zuk bertan egin dezakezu."
+   ],
+   [
+    "Inskripzioa osorik dago?",
+    "Ez beti: testu luzeak moztuta daude. Irakurri bertan."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "oroitarria",
+  "monument": "monumentua",
+  "artwork": "artelan publikoa",
+  "plaque": "plaka",
+  "statue": "estatua",
+  "bust": "bustoa",
+  "war_memorial": "gerrako oroitarria",
+  "sculpture": "eskultura",
+  "mural": "horma-irudia",
+  "graffiti": "grafitia",
+  "mosaic": "mosaikoa",
+  "installation": "instalazioa",
+  "stone": "harria",
+  "metal": "metala"
+ },
+ "filters": {
+  "plaque": "🪧 Plakak",
+  "statue": "🗿 Estatuak",
+  "art": "🎨 Artelanak"
+ }
+}

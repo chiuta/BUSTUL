@@ -1,0 +1,66 @@
+{
+ "tagline": "estatuas, placas conmemorativas e arte urbana",
+ "singular": "Obra",
+ "fields": {
+  "historic": "Tipo histórico",
+  "tourism": "Tipo",
+  "memorial": "Tipo de monumento conmemorativo",
+  "artwork_type": "Tipo de obra",
+  "artist_name": "Artista",
+  "start_date": "Data de",
+  "inscription": "Inscrición",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ No seu sitio",
+  "damaged": "🔨 Danada",
+  "missing": "❓ Desaparecida"
+ },
+ "landing": {
+  "headline": "Quen está nese pedestal?",
+  "lead": "Estatuas, bustos, placas e arte pública en Romanía, cos detalles rexistrados en OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Dando un paseo",
+    "Atopa a obra que tes máis preto."
+   ],
+   [
+    "🔨",
+    "Vandalismo ou perda",
+    "Avisa de que unha obra está danada ou desapareceu."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que algunhas non teñen nome nin artista?",
+    "Porque ninguén os engadiu a OpenStreetMap. Podes facelo alí."
+   ],
+   [
+    "Está completa a inscrición?",
+    "Non sempre: os textos longos aparecen cortados. Léea no lugar."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "monumento conmemorativo",
+  "monument": "monumento",
+  "artwork": "obra de arte pública",
+  "plaque": "placa",
+  "statue": "estatua",
+  "bust": "busto",
+  "war_memorial": "monumento aos caídos",
+  "sculpture": "escultura",
+  "mural": "mural",
+  "graffiti": "graffiti",
+  "mosaic": "mosaico",
+  "installation": "instalación",
+  "stone": "pedra",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Placas",
+  "statue": "🗿 Estatuas",
+  "art": "🎨 Obras de arte"
+ }
+}

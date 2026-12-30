@@ -1,0 +1,66 @@
+{
+ "tagline": "izithombe eziqoshiwe, amapuleti esikhumbuzo nobuciko basemgwaqweni",
+ "singular": "Umsebenzi wobuciko",
+ "fields": {
+  "historic": "Uhlobo lomlando",
+  "tourism": "Uhlobo",
+  "memorial": "Uhlobo lwesikhumbuzo",
+  "artwork_type": "Uhlobo lomsebenzi wobuciko",
+  "artist_name": "Umdwebi noma umqophi",
+  "start_date": "Kusukela ngonyaka",
+  "inscription": "Umbhalo oqoshiwe",
+  "material": "Izinto elakhiwe ngazo"
+ },
+ "reports": {
+  "ok": "✅ Kusendaweni yakho",
+  "damaged": "🔨 Kulimele",
+  "missing": "❓ Akusekho"
+ },
+ "landing": {
+  "headline": "Ubani lo omi kuleso sisekelo?",
+  "lead": "Izithombe eziqoshiwe, ama-bust, amapuleti nobuciko bomphakathi eRomania, nemininingwane ebhalwe ku-OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Uma uzihambela",
+    "Thola umsebenzi wobuciko oseduze nawe."
+   ],
+   [
+    "🔨",
+    "Ukucekelwa phansi noma ukulahleka",
+    "Qaphelisa ukuthi umsebenzi wobuciko ulimele noma awusekho."
+   ]
+  ],
+  "faq": [
+   [
+    "Kungani eminye ingenalo igama noma umdwebi?",
+    "Ngoba akekho oselifakile ku-OpenStreetMap. Wena ungakwenza lokho khona."
+   ],
+   [
+    "Ingabe umbhalo oqoshiwe uphelele?",
+    "Akunjalo njalo: imibhalo emide iyanqanyulwa. Yifunde lapho ikhona."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "isikhumbuzo",
+  "monument": "isikhumbuzo esikhulu",
+  "artwork": "ubuciko bomphakathi",
+  "plaque": "ipuleti",
+  "statue": "isithombe esiqoshiwe",
+  "bust": "i-bust",
+  "war_memorial": "isikhumbuzo sempi",
+  "sculpture": "umfanekiso oqoshiwe",
+  "mural": "umdwebo wasodongeni",
+  "graffiti": "i-graffiti",
+  "mosaic": "i-mosaic",
+  "installation": "umsebenzi wobuciko ofakiwe",
+  "stone": "itshe",
+  "metal": "insimbi"
+ },
+ "filters": {
+  "plaque": "🪧 Amapuleti",
+  "statue": "🗿 Izithombe eziqoshiwe",
+  "art": "🎨 Imisebenzi yobuciko"
+ }
+}

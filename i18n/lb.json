@@ -1,0 +1,66 @@
+{
+ "tagline": "Statuen, Gedenktafelen a Street-Art",
+ "singular": "Wierk",
+ "fields": {
+  "historic": "Historeschen Typ",
+  "tourism": "Typ",
+  "memorial": "Typ vu Monument",
+  "artwork_type": "Typ vu Konschtwierk",
+  "artist_name": "Kënschtler",
+  "start_date": "Datéiert vu",
+  "inscription": "Inschrëft",
+  "material": "Material"
+ },
+ "reports": {
+  "ok": "✅ Op senger Plaz",
+  "damaged": "🔨 Beschiedegt",
+  "missing": "❓ Fort"
+ },
+ "landing": {
+  "headline": "Wien ass op deem Sockel?",
+  "lead": "Statuen, Büsten, Tafelen a Konscht am ëffentleche Raum a Rumänien, mat den Detailer, déi an OpenStreetMap agedroe sinn.",
+  "cards": [
+   [
+    "🚶",
+    "Op engem Spadséiergang",
+    "Fannt dat noosst Wierk."
+   ],
+   [
+    "🔨",
+    "Vandalismus oder Verloscht",
+    "Mellt, datt e Wierk beschiedegt oder fort ass."
+   ]
+  ],
+  "faq": [
+   [
+    "Firwat feelt bei verschiddenen den Numm oder de Kënschtler?",
+    "Well nach keen se an OpenStreetMap derbäigesat huet. Dir kënnt dat do maachen."
+   ],
+   [
+    "Ass d'Inschrëft komplett?",
+    "Net ëmmer: laang Texter ginn ofgeschnidden. Liest se op der Plaz."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "Gedenkmonument",
+  "monument": "Monument",
+  "artwork": "ëffentlecht Konschtwierk",
+  "plaque": "Tafel",
+  "statue": "Statu",
+  "bust": "Büst",
+  "war_memorial": "Krichsmonument",
+  "sculpture": "Skulptur",
+  "mural": "Wandmolerei",
+  "graffiti": "Graffiti",
+  "mosaic": "Mosaik",
+  "installation": "Installatioun",
+  "stone": "Steen",
+  "metal": "Metall"
+ },
+ "filters": {
+  "plaque": "🪧 Tafelen",
+  "statue": "🗿 Statuen",
+  "art": "🎨 Konschtwierker"
+ }
+}

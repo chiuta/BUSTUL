@@ -1,0 +1,66 @@
+{
+ "tagline": "cerfluniau, placiau coffa a chelf stryd",
+ "singular": "Gwaith",
+ "fields": {
+  "historic": "Math hanesyddol",
+  "tourism": "Math",
+  "memorial": "Math o gofeb",
+  "artwork_type": "Math o waith celf",
+  "artist_name": "Artist",
+  "start_date": "Yn dyddio o",
+  "inscription": "Arysgrif",
+  "material": "Deunydd"
+ },
+ "reports": {
+  "ok": "✅ Yn ei le",
+  "damaged": "🔨 Wedi'i ddifrodi",
+  "missing": "❓ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Pwy sydd ar y pedestal yna?",
+  "lead": "Cerfluniau, penddelwau, placiau a chelf gyhoeddus yn Rwmania, gyda'r manylion a gofnodwyd yn OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Wrth fynd am dro",
+    "Dewch o hyd i'r gwaith agosaf atoch."
+   ],
+   [
+    "🔨",
+    "Fandaliaeth neu golled",
+    "Nodwch fod gwaith wedi'i ddifrodi neu wedi mynd."
+   ]
+  ],
+  "faq": [
+   [
+    "Pam nad oes enw nac artist ar rai?",
+    "Am nad oes neb wedi'u hychwanegu at OpenStreetMap. Gallwch chi wneud hynny yno."
+   ],
+   [
+    "Ydy'r arysgrif yn gyflawn?",
+    "Ddim bob amser: caiff testunau hir eu cwtogi. Darllenwch hi ar y safle."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "cofeb",
+  "monument": "heneb",
+  "artwork": "gwaith celf cyhoeddus",
+  "plaque": "plac",
+  "statue": "cerflun",
+  "bust": "penddelw",
+  "war_memorial": "cofeb ryfel",
+  "sculpture": "cerfluniaeth",
+  "mural": "murlun",
+  "graffiti": "graffiti",
+  "mosaic": "mosaig",
+  "installation": "gosodwaith",
+  "stone": "carreg",
+  "metal": "metel"
+ },
+ "filters": {
+  "plaque": "🪧 Placiau",
+  "statue": "🗿 Cerfluniau",
+  "art": "🎨 Gweithiau celf"
+ }
+}

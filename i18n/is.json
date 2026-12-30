@@ -1,0 +1,66 @@
+{
+ "tagline": "styttur, minningarskildir og götulist",
+ "singular": "Verk",
+ "fields": {
+  "historic": "Söguleg tegund",
+  "tourism": "Tegund",
+  "memorial": "Tegund minnisvarða",
+  "artwork_type": "Tegund listaverks",
+  "artist_name": "Listamaður",
+  "start_date": "Frá árinu",
+  "inscription": "Áletrun",
+  "material": "Efni"
+ },
+ "reports": {
+  "ok": "✅ Á sínum stað",
+  "damaged": "🔨 Skemmt",
+  "missing": "❓ Horfið"
+ },
+ "landing": {
+  "headline": "Hver stendur á þessum stalli?",
+  "lead": "Styttur, brjóstmyndir, skildir og list í almannarými í Rúmeníu, með upplýsingunum sem skráðar eru í OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Á göngu",
+    "Finndu verkið sem er næst þér."
+   ],
+   [
+    "🔨",
+    "Skemmdarverk eða hvarf",
+    "Láttu vita ef verk er skemmt eða horfið."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvers vegna vantar nafn eða listamann á sum verk?",
+    "Vegna þess að enginn hefur bætt þeim við í OpenStreetMap. Þú getur gert það þar."
+   ],
+   [
+    "Er áletrunin heil?",
+    "Ekki alltaf: langir textar eru styttir. Lestu hana á staðnum."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "minnisvarði",
+  "monument": "minnismerki",
+  "artwork": "listaverk í almannarými",
+  "plaque": "skjöldur",
+  "statue": "stytta",
+  "bust": "brjóstmynd",
+  "war_memorial": "stríðsminnisvarði",
+  "sculpture": "höggmynd",
+  "mural": "veggmynd",
+  "graffiti": "veggjakrot",
+  "mosaic": "mósaík",
+  "installation": "innsetning",
+  "stone": "steinn",
+  "metal": "málmur"
+ },
+ "filters": {
+  "plaque": "🪧 Skildir",
+  "statue": "🗿 Styttur",
+  "art": "🎨 Listaverk"
+ }
+}
