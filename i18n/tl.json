@@ -1,0 +1,66 @@
+{
+ "tagline": "mga estatwa, alaalang plake at sining sa kalye",
+ "singular": "Likha",
+ "fields": {
+  "historic": "Uri sa kasaysayan",
+  "tourism": "Uri",
+  "memorial": "Uri ng alaala",
+  "artwork_type": "Uri ng likhang-sining",
+  "artist_name": "Artista",
+  "start_date": "Mula pa noong",
+  "inscription": "Nakaukit na teksto",
+  "material": "Materyal"
+ },
+ "reports": {
+  "ok": "✅ Nasa puwesto",
+  "damaged": "🔨 Nasira",
+  "missing": "❓ Wala na"
+ },
+ "landing": {
+  "headline": "Sino ang nasa pedestal na iyon?",
+  "lead": "Mga estatwa, busto, plake at pampublikong sining sa Romania, kasama ang mga detalyeng nakatala sa OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Habang namamasyal",
+    "Hanapin ang likhang pinakamalapit sa iyo."
+   ],
+   [
+    "🔨",
+    "Paninira o pagkawala",
+    "Itala na nasira o nawala ang isang likha."
+   ]
+  ],
+  "faq": [
+   [
+    "Bakit walang pangalan o artista ang ilan?",
+    "Dahil wala pang nagdagdag nito sa OpenStreetMap. Magagawa mo iyon doon."
+   ],
+   [
+    "Kumpleto ba ang nakaukit na teksto?",
+    "Hindi palagi: pinuputol ang mahahabang teksto. Basahin ito sa mismong lugar."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "alaala",
+  "monument": "monumento",
+  "artwork": "pampublikong likhang-sining",
+  "plaque": "plake",
+  "statue": "estatwa",
+  "bust": "busto",
+  "war_memorial": "alaala ng digmaan",
+  "sculpture": "eskultura",
+  "mural": "mural",
+  "graffiti": "graffiti",
+  "mosaic": "mosaic",
+  "installation": "installation",
+  "stone": "bato",
+  "metal": "metal"
+ },
+ "filters": {
+  "plaque": "🪧 Mga plake",
+  "statue": "🗿 Mga estatwa",
+  "art": "🎨 Mga likhang-sining"
+ }
+}
