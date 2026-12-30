@@ -1,0 +1,66 @@
+{
+ "tagline": "arca, plak dan seni jalanan",
+ "singular": "Karya",
+ "fields": {
+  "historic": "Jenis sejarah",
+  "tourism": "Jenis",
+  "memorial": "Jenis tugu",
+  "artwork_type": "Jenis karya",
+  "artist_name": "Artis",
+  "start_date": "Tempoh",
+  "inscription": "Inskripsi",
+  "material": "Bahan"
+ },
+ "reports": {
+  "ok": "✅ Masih ada",
+  "damaged": "🔨 Rosak",
+  "missing": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Siapa yang berdiri di atas tapak itu?",
+  "lead": "Patung, arca dada, plak dan seni awam di Romania, dengan butiran yang dicatat di OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Semasa bersiar-siar",
+    "Cari karya yang paling dekat dengan anda."
+   ],
+   [
+    "🔨",
+    "Vandalisme atau kehilangan",
+    "Catat karya yang rosak atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Mengapa sesetengahnya tiada nama atau artis?",
+    "Kerana belum ada orang menambahkannya di OpenStreetMap. Anda boleh melakukannya di sana."
+   ],
+   [
+    "Adakah inskripsi itu lengkap?",
+    "Tidak selalu: teks panjang dipendekkan. Bacalah di tempatnya."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "peringatan",
+  "monument": "tugu",
+  "artwork": "karya awam",
+  "plaque": "plak",
+  "statue": "patung",
+  "bust": "arca dada",
+  "war_memorial": "tugu peperangan",
+  "sculpture": "arca",
+  "mural": "mural",
+  "graffiti": "grafiti",
+  "mosaic": "mozek",
+  "installation": "instalasi",
+  "stone": "batu",
+  "metal": "logam"
+ },
+ "filters": {
+  "plaque": "🪧 Plak",
+  "statue": "🗿 Patung",
+  "art": "🎨 Karya seni"
+ }
+}
