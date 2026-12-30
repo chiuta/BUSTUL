@@ -1,0 +1,66 @@
+{
+ "tagline": "patung, plakat peringatan, dan seni jalanan",
+ "singular": "Karya",
+ "fields": {
+  "historic": "Jenis sejarah",
+  "tourism": "Jenis",
+  "memorial": "Jenis tugu peringatan",
+  "artwork_type": "Jenis karya seni",
+  "artist_name": "Seniman",
+  "start_date": "Bertanggal",
+  "inscription": "Prasasti",
+  "material": "Bahan"
+ },
+ "reports": {
+  "ok": "✅ Ada di tempatnya",
+  "damaged": "🔨 Rusak",
+  "missing": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Siapa yang ada di atas tumpuan itu?",
+  "lead": "Patung, patung dada, plakat, dan seni publik di Rumania, dengan detail yang tercatat di OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Saat berjalan-jalan",
+    "Temukan karya terdekat dengan Anda."
+   ],
+   [
+    "🔨",
+    "Vandalisme atau kehilangan",
+    "Catat bahwa sebuah karya rusak atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Mengapa sebagian tanpa nama atau seniman?",
+    "Karena belum ada yang menambahkannya ke OpenStreetMap. Anda bisa melakukannya di sana."
+   ],
+   [
+    "Apakah prasastinya lengkap?",
+    "Tidak selalu: teks panjang dipotong. Bacalah di tempat."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "tugu peringatan",
+  "monument": "monumen",
+  "artwork": "karya seni publik",
+  "plaque": "plakat",
+  "statue": "patung",
+  "bust": "patung dada",
+  "war_memorial": "tugu perang",
+  "sculpture": "pahatan",
+  "mural": "mural",
+  "graffiti": "grafiti",
+  "mosaic": "mozaik",
+  "installation": "instalasi",
+  "stone": "batu",
+  "metal": "logam"
+ },
+ "filters": {
+  "plaque": "🪧 Plakat",
+  "statue": "🗿 Patung",
+  "art": "🎨 Karya seni"
+ }
+}
