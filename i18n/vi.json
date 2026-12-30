@@ -1,0 +1,66 @@
+{
+ "tagline": "tượng, bia tưởng niệm và nghệ thuật đường phố",
+ "singular": "Tác phẩm",
+ "fields": {
+  "historic": "Loại di tích",
+  "tourism": "Loại",
+  "memorial": "Loại đài tưởng niệm",
+  "artwork_type": "Loại tác phẩm",
+  "artist_name": "Nghệ sĩ",
+  "start_date": "Niên đại",
+  "inscription": "Dòng khắc",
+  "material": "Chất liệu"
+ },
+ "reports": {
+  "ok": "✅ Còn nguyên chỗ",
+  "damaged": "🔨 Bị hư hại",
+  "missing": "❓ Biến mất"
+ },
+ "landing": {
+  "headline": "Ai đứng trên bệ kia?",
+  "lead": "Tượng, tượng bán thân, bia và nghệ thuật công cộng ở Romania, với chi tiết ghi trên OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Khi đi dạo",
+    "Tìm tác phẩm gần bạn nhất."
+   ],
+   [
+    "🔨",
+    "Phá hoại hoặc mất mát",
+    "Ghi nhận tác phẩm bị hư hại hoặc biến mất."
+   ]
+  ],
+  "faq": [
+   [
+    "Sao một số không có tên hay tác giả?",
+    "Vì chưa ai thêm vào OpenStreetMap. Bạn có thể thêm ở đó."
+   ],
+   [
+    "Dòng khắc có đầy đủ không?",
+    "Không phải lúc nào cũng vậy: văn bản dài bị cắt ngắn. Hãy đọc tại chỗ."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "đài tưởng niệm",
+  "monument": "tượng đài",
+  "artwork": "tác phẩm công cộng",
+  "plaque": "bia",
+  "statue": "tượng",
+  "bust": "tượng bán thân",
+  "war_memorial": "đài liệt sĩ",
+  "sculpture": "điêu khắc",
+  "mural": "tranh tường",
+  "graffiti": "graffiti",
+  "mosaic": "tranh ghép mảnh",
+  "installation": "sắp đặt",
+  "stone": "đá",
+  "metal": "kim loại"
+ },
+ "filters": {
+  "plaque": "🪧 Bia",
+  "statue": "🗿 Tượng",
+  "art": "🎨 Tác phẩm"
+ }
+}
