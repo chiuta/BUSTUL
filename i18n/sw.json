@@ -1,0 +1,66 @@
+{
+ "tagline": "sanamu, vibao vya kumbukumbu na sanaa ya mitaani",
+ "singular": "Kazi",
+ "fields": {
+  "historic": "Aina ya kihistoria",
+  "tourism": "Aina",
+  "memorial": "Aina ya kumbukumbu",
+  "artwork_type": "Aina ya sanaa",
+  "artist_name": "Msanii",
+  "start_date": "Ya tangu",
+  "inscription": "Maandishi",
+  "material": "Nyenzo"
+ },
+ "reports": {
+  "ok": "✅ Ipo mahali pake",
+  "damaged": "🔨 Imeharibiwa",
+  "missing": "❓ Imetoweka"
+ },
+ "landing": {
+  "headline": "Ni nani juu ya jukwaa lile?",
+  "lead": "Sanamu, sanamu za kifua, vibao na sanaa ya umma nchini Romania, na maelezo yaliyoandikwa katika OpenStreetMap.",
+  "cards": [
+   [
+    "🚶",
+    "Matembezini",
+    "Tafuta kazi iliyo karibu nawe."
+   ],
+   [
+    "🔨",
+    "Uharibifu au upotevu",
+    "Andika kwamba kazi imeharibiwa au imetoweka."
+   ]
+  ],
+  "faq": [
+   [
+    "Kwa nini baadhi hazina jina wala msanii?",
+    "Kwa sababu hakuna aliyeviongeza katika OpenStreetMap. Unaweza kufanya hivyo huko."
+   ],
+   [
+    "Je, maandishi ni kamili?",
+    "Si daima: maandishi marefu yanakatwa. Yasome hapo mahali."
+   ]
+  ]
+ },
+ "values": {
+  "memorial": "kumbukumbu",
+  "monument": "mnara",
+  "artwork": "sanaa ya umma",
+  "plaque": "kibao",
+  "statue": "sanamu",
+  "bust": "sanamu ya kifua",
+  "war_memorial": "kumbukumbu ya vita",
+  "sculpture": "uchongaji",
+  "mural": "mchoro wa ukutani",
+  "graffiti": "grafiti",
+  "mosaic": "mozaiki",
+  "installation": "usanikishaji",
+  "stone": "jiwe",
+  "metal": "chuma"
+ },
+ "filters": {
+  "plaque": "🪧 Vibao",
+  "statue": "🗿 Sanamu",
+  "art": "🎨 Kazi za sanaa"
+ }
+}
